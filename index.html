@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Projeto 8 Horas</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: radial-gradient(circle at top, #0a0f2c, #020617);
+    color: white;
+    overflow-x: hidden;
+}
+
+/* BRILHOS */
+body::before {
+    content: "";
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background-image: radial-gradient(white 1px, transparent 1px);
+    background-size: 40px 40px;
+    opacity: 0.08;
+    pointer-events: none;
+}
+
+/* MENU */
+nav {
+    background-color: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    padding: 15px;
+    text-align: center;
+}
+
+nav button {
+    background: none;
+    border: none;
+    color: #e0e7ff;
+    margin: 0 15px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+nav button:hover {
+    color: #ffffff;
+    transform: scale(1.1);
+}
+
+/* SEÇÕES */
+.section {
+    display: none;
+    padding: 60px;
+}
+
+.active {
+    display: block;
+}
+
+/* TÍTULOS */
+.title {
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 24px;
+}
+
+/* GRUPO */
+.grupo-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.membro {
+    text-align: center;
+    width: 150px;
+}
+
+.membro img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* CARDS */
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 25px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+/* BOTÃO */
+button.submit {
+    margin-top: 10px;
+    background-color: #1e3a8a;
+    color: white;
+    padding: 12px;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+/* COELHO */
+.coelho {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    width: 200px;
+    opacity: 0.15;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <button onclick="showSection('home')">Projeto</button>
+    <button onclick="showSection('grupo')">Grupo</button>
+    <button onclick="showSection('historias')">Histórias</button>
+</nav>
+
+<!-- HOME -->
+<div id="home" class="section active">
+    <h1 class="title">Projeto 8 Horas</h1>
+
+    <div class="card">
+        <h2>O que é o projeto?</h2>
+        <p>
+        O projeto 8 horas é pensado na realidade de muitos jovens e adultos que não têm suas 24 horas distribuídas de forma correta.
+        O ideal seria dividir em 8 horas para descanso, 8 horas para lazer e 8 horas para trabalho.
+        </p>
+
+        <p>
+        O projeto tem a intenção de compartilhar histórias reais de pessoas que tiveram seus sonhos destruídos ou que superaram dificuldades,
+        ou que precisaram adaptar seus sonhos por causa da vida.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Objetivo</h2>
+        <p>
+        O projeto 8 horas tem o intuito de fazer as pessoas refletirem sobre suas 24 horas e melhorar sua saúde mental e física,
+        através de relatos reais que trazem motivação e reflexão.
+        </p>
+    </div>
+</div>
+
+<!-- GRUPO -->
+<div id="grupo" class="section">
+    <h1 class="title">Nosso Grupo</h1>
+
+    <div class="card">
+        <div class="grupo-container">
+
+            <div class="membro">
+                <img src=ellen.jpg>
+                <h3>Ellen Christine</h3>
+                <p>Administração</p>
+            </div>
+
+            <div class="membro">
+                <img src=trujilho.jpg>
+                <h3>Juliana Trujilho</h3>
+                <p>Ilustradora</p>
+            </div>
+
+            <div class="membro">
+                <img src=lolopc.jpg>
+                <h3>Lorena Cavalcante</h3>
+                <p>Roteirista</p>
+            </div>
+
+            <div class="membro">
+                <img src=beca.jpg>
+                
+                <h3>Rebeca Waideman</h3>
+                <p>Diretora</p>
+            </div>
+
+    
+
+            <div class="membro">
+                <img src=valen.jpg>
+                <h3>Valentina Zottich</h3>
+                <p>Mídia</p>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- HISTÓRIAS -->
+<div id="historias" class="section">
+    <h1 class="title">Compartilhe sua História</h1>
+    <p style="margin-bottom:15px;">
+Sua história é única e pode inspirar outras pessoas que estão passando por desafios semelhantes.
+Compartilhe sua experiência, seus sonhos e as dificuldades que enfrentou ao longo do caminho.
+Seu relato pode trazer reflexão, motivação e até transformar a vida de alguém.
+</p>
+
+    <div class="card">
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLScD6jvsfjulfZK3Dc9vSTDuhW8UetLhVJTctaFvvgi7evfjrA/viewform?usp=dialog" target="_blank">
+            <button class="submit">Compartilhar história</button>
+        </a>
+    </div>
+
+    <div class="card">
+        <h2>Exemplos de histórias</h2>
+        <p><strong>Persistência:</strong> Alguém que lutou anos até conquistar seu sonho.</p>
+        <p><strong>Interrupção:</strong> Um sonho que não pôde ser realizado.</p>
+        <p><strong>Adaptação:</strong> Um sonho que mudou ao longo da vida.</p>
+    </div>
+</div>
+
+<!-- COELHO -->
+<img class = coelho src=coelho.png.png>
+
+<script>
+function showSection(id) {
+    document.querySelectorAll('.section').forEach(sec => sec.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+}
+</script>
+
+</body>
+</html>
